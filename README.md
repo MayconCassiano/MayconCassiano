@@ -1,166 +1,118 @@
-# 🚀 Maycon Cassiano
+# Olá! Eu sou Maycon Cassiano 👋
 
-### 💻 Desenvolvedor Júnior | Estudante de Análise e Desenvolvimento de Sistemas
+### Estudante de Análise e Desenvolvimento de Sistemas | Foco em Java e Desenvolvimento Backend
 
-📚 **Análise e Desenvolvimento de Sistemas** — UNINASSAU
-🎓 **Formação complementar em tecnologia** — Alura
-🏢 **Analista Júnior de Secretaria** — Grupo Ser Educacional
-💻 Foco atual: **Java, Backend e Desenvolvimento Web**
+Sou estudante de Análise e Desenvolvimento de Sistemas e profissional com experiência em ambiente corporativo, atualmente atuando como **Analista Júnior de Secretaria no Grupo Ser Educacional**.
 
----
+Estou direcionando minha carreira para o desenvolvimento de software, com **foco principal na linguagem Java, Programação Orientada a Objetos (POO) e desenvolvimento backend**.
 
-## 👤 Sobre mim
+Minha trajetória profissional foi construída por meio de uma evolução de responsabilidades: comecei como Aprendiz Administrativo, passei por Auxiliar de Secretaria e cheguei à posição de Analista Júnior.
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e profissional em desenvolvimento na área de tecnologia.
+Essa experiência me proporcionou contato direto com processos organizacionais, análise e validação de informações, documentação, relatórios, indicadores e sistemas corporativos.
 
-Atualmente trabalho como **Analista Júnior de Secretaria**, onde desenvolvo experiência com rotinas administrativas, organização de informações, atendimento e utilização de sistemas corporativos. Paralelamente, venho construindo minha base técnica em programação e desenvolvimento de aplicações.
+Acredito que desenvolver software vai além de escrever código: exige compreender problemas, analisar cenários e construir soluções que atendam às necessidades reais das pessoas e dos negócios.
 
-Meu principal foco de estudos é **Java e desenvolvimento backend**, com aprofundamento em **Spring Boot, APIs REST, bancos de dados, autenticação e arquitetura de aplicações**.
-
-Também desenvolvo conhecimentos em frontend, utilizando **React e TypeScript**, buscando compreender o desenvolvimento de aplicações de forma full-stack e a integração entre frontend, backend e banco de dados.
-
-Gosto de transformar ideias em projetos práticos, buscando compreender não apenas a escrita do código, mas também **regras de negócio, estrutura de sistemas, persistência de dados, segurança e organização da aplicação**.
+Meu objetivo é unir a experiência que adquiri no ambiente empresarial à minha evolução técnica em Java, contribuindo para o desenvolvimento de sistemas confiáveis, organizados e eficientes.
 
 ---
 
-## 🧠 Tecnologias
+## 💼 Experiência profissional
 
-### ☕ Linguagens
+**Grupo Ser Educacional**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
+- Evolução profissional em três posições, assumindo responsabilidades progressivamente maiores.
+- Análise, conferência e validação de documentos e informações.
+- Organização e acompanhamento de processos internos.
+- Elaboração e acompanhamento de relatórios e dashboards.
+- Utilização de sistemas corporativos, incluindo TOTVS.
+- Tratamento de demandas que exigem atenção aos detalhes, organização e resolução de problemas.
 
-### ⚙️ Backend
+**Competências desenvolvidas na experiência profissional:**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge\&logo=flyway\&logoColor=white)
-
-### 🌐 Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-
-### 🗄️ Banco de Dados
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-
-### 🛠️ Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+- Pensamento analítico e resolução de problemas.
+- Compreensão de processos empresariais.
+- Organização e responsabilidade no tratamento de informações.
+- Identificação de inconsistências e análise de dados.
+- Capacidade de compreender necessidades operacionais e fluxos de trabalho.
 
 ---
 
-## 🛠️ Stack atual
+## ☕ Foco em desenvolvimento Java
 
-| Área                    | Tecnologias / Ferramentas                     |
-| ----------------------- | --------------------------------------------- |
-| **Linguagem principal** | Java                                          |
-| **Backend**             | Spring Boot, Spring Security, JPA / Hibernate |
-| **APIs**                | REST, autenticação JWT                        |
-| **Banco de Dados**      | PostgreSQL, SQL                               |
-| **Frontend**            | React, TypeScript, Vite, Tailwind CSS         |
-| **Web**                 | HTML5, CSS3                                   |
-| **Migrations**          | Flyway                                        |
-| **DevOps / Ambiente**   | Docker, Docker Compose, Linux                 |
-| **Versionamento**       | Git & GitHub                                  |
+Java é a principal linguagem que estou estudando e utilizando para construir minha base como desenvolvedor.
 
----
+Atualmente, concentro meus estudos em:
 
-## 🚀 Projeto em destaque
+- Fundamentos da linguagem Java.
+- Lógica de programação e resolução de problemas.
+- Programação Orientada a Objetos (POO).
+- Classes, objetos, métodos e atributos.
+- Estruturas de controle e estruturas de dados.
+- Tratamento de exceções.
+- Coleções e manipulação de dados.
+- Fundamentos de desenvolvimento backend.
 
-### 🍔 Sistema de pedidos para hamburgueria
-
-Aplicação **full-stack** desenvolvida como projeto prático, com foco em **Java, Spring Boot, regras de negócio, persistência de dados e arquitetura backend**.
-
-**Tecnologias principais:**
-
-* ☕ Java 21
-* Spring Boot
-* Spring Security + JWT
-* Spring Data JPA / Hibernate
-* PostgreSQL
-* Flyway
-* REST API
-* React + TypeScript
-* Vite
-* Tailwind CSS
-* Docker + Docker Compose
-
-**Principais funcionalidades:**
-
-* 🛒 Carrinho de compras
-* 🍔 Catálogo de produtos e adicionais
-* 📦 Controle de estoque
-* 📋 Criação e gerenciamento de pedidos
-* 🔐 Área administrativa protegida
-* 🔑 Autenticação com JWT
-* 📊 Gerenciamento de produtos e pedidos
-* 🧾 Histórico e identificação dos pedidos
-* 📱 Integração com WhatsApp
-* 💾 Persistência dos pedidos no PostgreSQL
-* 🔄 Controle de idempotência para evitar duplicidade de pedidos
-* 🔒 Aplicação de regras de negócio no backend
-
-> Projeto desenvolvido com foco em **backend, regras de negócio, consistência de dados, controle de estoque, segurança e integração entre frontend, API e banco de dados**.
+Meu objetivo é aprofundar esses conhecimentos e avançar para o desenvolvimento de aplicações backend com Java, construindo uma base sólida antes de evoluir para arquiteturas e ferramentas mais avançadas.
 
 ---
 
-## 🎯 Atualmente
+## 🛠️ Conhecimentos complementares
 
-Meu principal foco de desenvolvimento está em **Java e backend**, estudando e praticando:
-
-* ☕ **Java**
-* 🍃 **Spring Boot**
-* 🔐 **Spring Security e JWT**
-* 🔌 **APIs REST**
-* 🗄️ **SQL e PostgreSQL**
-* 🏗️ **JPA / Hibernate**
-* 🔄 **Flyway e migrations**
-* 🐳 **Docker e Docker Compose**
-* 🧱 **Arquitetura e organização de aplicações**
-* ⚛️ **React e TypeScript** como complemento para desenvolvimento full-stack
-* 🔧 **Git e GitHub**
-
-Busco fortalecer minha base em **desenvolvimento backend com Java**, criando projetos cada vez mais completos e aplicando conceitos de programação, orientação a objetos, banco de dados, segurança, APIs e regras de negócio.
+| Área | Conhecimentos |
+|---|---|
+| Linguagem principal de estudo | Java |
+| Programação | Lógica de programação e POO |
+| Banco de dados | SQL e PostgreSQL |
+| Desenvolvimento web | HTML, CSS e JavaScript |
+| Ferramentas | Git e GitHub |
+| Ambiente de desenvolvimento | Linux |
+| Sistemas corporativos | TOTVS |
 
 ---
 
-## 🎯 Objetivos
+## 🎓 Formação acadêmica
 
-### Curto prazo
+**Análise e Desenvolvimento de Sistemas**  
+UNINASSAU  
+Outubro/2025 – Dezembro/2027 (previsão de conclusão)
 
-Consolidar minha base em **Java, Spring Boot, SQL e desenvolvimento backend**, desenvolvendo projetos práticos e aprofundando meus conhecimentos em APIs, bancos de dados e segurança.
+**Formação complementar – Alura**
 
-### Médio prazo
+12 certificados, totalizando 76 horas de estudos em:
 
-Atuar profissionalmente como **desenvolvedor Java/backend**, participando de projetos reais, trabalhando em equipe e aplicando boas práticas de desenvolvimento de software.
-
-### Longo prazo
-
-Construir uma carreira sólida como **desenvolvedor de software**, aprofundando meus conhecimentos em Java e arquitetura de sistemas e evoluindo para a construção de aplicações robustas, escaláveis e bem estruturadas.
-
----
-
-## 📚 Formação
-
-**Análise e Desenvolvimento de Sistemas**
-UNINASSAU
-
-**Formação complementar em tecnologia**
-Alura
+- Lógica de programação.
+- Python e fundamentos de programação.
+- Git e GitHub.
+- HTML e CSS.
+- Inteligência Artificial Generativa.
+- Engenharia de Prompt.
 
 ---
 
-## 📬 Contato
+## 🧠 Minha visão sobre tecnologia
 
-🔗 **LinkedIn:** [linkedin.com/in/maycon-santos-35053a345](https://www.linkedin.com/in/maycon-santos-35053a345/)
+Tenho interesse em desenvolver soluções que conectem tecnologia e necessidades empresariais.
+
+Minha experiência profissional me ensinou a importância de compreender um processo antes de tentar melhorá-lo. Levo essa perspectiva para meus estudos em programação.
+
+Acredito em três princípios:
+
+- **Pensamento analítico:** entender o problema antes de propor uma solução.
+- **Código com propósito:** desenvolver soluções organizadas, compreensíveis e úteis.
+- **Aprendizado contínuo:** estudar, praticar, receber feedback e evoluir constantemente.
+
+Quero construir minha carreira como desenvolvedor Java, aprofundando meus conhecimentos em backend, bancos de dados e sistemas empresariais.
+
+---
+
+## 🌐 Vamos nos conectar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/maycon-santos-35053a345/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repositórios-black?style=for-the-badge&logo=github)](https://github.com/MayconCassiano)
+
+📧 **E-mail:** mayconstts3@gmail.com
+
+---
+
+*Em constante evolução, com foco em Java, desenvolvimento backend e soluções para desafios reais.*
