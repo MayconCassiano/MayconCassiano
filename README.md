@@ -155,6 +155,6 @@ Busco oportunidades para aplicar meus conhecimentos, aprender com profissionais 
 
 ## 🌐 Vamos nos conectar?
 
-- [LinkedIn](https://www.linkedin.com/in/maycon-santos-35053a345/)
+- [LinkedIn](https://www.linkedin.com/in/maycon-cassiano-35053a345)
 - [GitHub](https://github.com/MayconCassiano)
 - **E-mail:** mayconstts3@gmail.com
